@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Professional Web Portfolio | IT & Database Administration</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Portfolio of a Database Administration specialist and Full-Stack Developer.">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-content">
+            <div class="logo">Portfolio.</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    
+    <header id="about" class="hero">
+        <div class="hero-text">
+            <h1>Hi, I engineer high-performance database architectures.</h1>
+            <p>I am an Information Technology professional specializing in Database Administration. I build secure, scalable web platforms and optimized backend systems that solve real-world problems for local communities.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </header>
+
+  
+    <section id="projects" class="projects">
+        <h2>The "Proof" Gallery</h2>
+        <div class="project-grid">
+            
+            <div class="project-card">
+                <h3>HOMEWEB MARKET</h3>
+                <p><strong>Problem:</strong> Home-based sellers in local communities lacked a centralized, dedicated platform to effectively promote their products online.</p>
+                <p><strong>Solution:</strong> Developed a functional web-based marketplace that bridges the gap between home sellers and local buyers, streamlining product discovery and communication.</p>
+                <div class="tech-stack">
+                    <span>HTML/CSS/JS</span>
+                    <span>Relational Database</span>
+                    <span>Web Hosting</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Database Optimization & Architecture</h3>
+                <p><strong>Problem:</strong> Inefficient data retrieval and unnormalized tables leading to slow query execution in business applications.</p>
+                <p><strong>Solution:</strong> Designed a normalized database schema, implementing advanced indexing and optimized stored procedures to significantly reduce query load times.</p>
+                <div class="tech-stack">
+                    <span>MS SQL Server 2021</span>
+                    <span>Database Administration</span>
+                    <span>Data Modeling</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Digital Content Management (Basik POV)</h3>
+                <p><strong>Problem:</strong> Building an audience and engaging a local community around outdoor fitness, hiking, and long-distance running.</p>
+                <p><strong>Solution:</strong> Managed a digital brand presence, curating high-quality media from local summits like Mount Madjaas, and utilizing analytics to grow engagement.</p>
+                <div class="tech-stack">
+                    <span>Social Media Management</span>
+                    <span>Content Strategy</span>
+                    <span>Analytics</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section id="resume" class="resume">
+        <h2>Live Resume</h2>
+        <div class="resume-content">
+            <div class="resume-column">
+                <h3>Education</h3>
+                <p><strong>Bachelor of Science in Information Technology</strong></p>
+                <p>Central Philippine University (3rd Year)</p>
+                <p><em>Specialization: Database Administration</em></p>
+            </div>
+            <div class="resume-column">
+                <h3>Technical Skills</h3>
+                <ul>
+                    <li>Database Management (MS SQL Server 2021, MySQL)</li>
+                    <li>Frontend Development (HTML5, CSS3, JavaScript)</li>
+                    <li>Backend Architecture & Query Optimization</li>
+                    <li>Version Control (Git/GitHub)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="contact">
+        <h2>Let's Connect</h2>
+        <p>Looking for a database specialist or IT developer? Reach out below.</p>
+        <form id="contactForm" action="/api/contact" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+            
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Personal Portfolio. Deployed via Cloudflare.</p>
+    </footer>
+
+</body>
+</html>
